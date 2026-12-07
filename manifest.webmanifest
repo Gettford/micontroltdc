@@ -1,0 +1,25 @@
+{
+  "name": "MiControl TDC — Control de Tarjetas de Crédito",
+  "short_name": "MiControl TDC",
+  "description": "Control personal de tarjetas de crédito en VES y USD con escaneo OCR de facturas, alertas de 30 días, abonos y estado de cuentas.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0f766e",
+  "lang": "es-VE",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
